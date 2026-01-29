@@ -17,7 +17,7 @@ terraform {
 
 variable "project" {
   type    = string
-  default = "digital-ocean-to-s3-migration-vw"
+  default = "do-to-s3-migration-vw"
 }
 
 
